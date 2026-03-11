@@ -21,7 +21,6 @@ export default function Home() {
       <TrustLogos />
       <Services />
       <Portfolio />
-      <CaseStudies />
       <Process />
       <Team />
       <Testimonials />

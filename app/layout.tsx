@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "ASCEND Media — Social Media Management & Content Creation Agency",
+  title: "Pixel perfection — Social Media Management & Content Creation Agency",
   description:
     "We create viral reels, stunning photoshoots, and social media strategies that grow your brand. Trusted by 500+ brands worldwide.",
   keywords: "social media agency, reel production, content creation, instagram growth, influencer marketing",

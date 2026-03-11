@@ -92,7 +92,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-14 pt-6 border-t border-[#222222] flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-[#555555]">
-            © 2025 ASCEND Media. All rights reserved. Built with ❤️ in Los Angeles.
+            © 2025 Pixel perfection. All rights reserved. Built with ❤️ in Los Angeles.
           </p>
           <div className="flex gap-6">
             {['Privacy Policy', 'Terms of Service', 'Cookie Policy'].map((item) => (
