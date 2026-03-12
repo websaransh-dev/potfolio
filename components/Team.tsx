@@ -20,7 +20,7 @@ const team: TeamMember[] = [
     role: 'Founder & CEO',
     bio: 'Hey I am Saransh Sharma a Founder & CEO of a Social Media Marketing Agency, a Professional Photographer, and a Social Media Strategist dedicated to helping businesses grow their online presence and build strong digital brands. With a passion for creativity and strategy, I specialize in creating impactful content, high-quality visuals, and result-driven social media strategies that help brands stand out in the digital world. From professional photography and content creation to social media management and marketing strategies, my goal is to help businesses connect with their audience and achieve real growth. I believe that every brand has a unique story, and through creative visuals, engaging content, and smart marketing, I help bring that story to life. My focus is not just on posting content, but on building brand identity, increasing engagement, and driving real business results. Whether you are a startup, local business, school, or established brand, I help transform your social media into a powerful marketing tool that attracts customers and builds trust.',
     gradient: 'from-[#FF6A3D] to-[#FFB38A]',
-    avatar: '/Foun.png',
+    avatar: '/founder.jpeg',
   },
   {
     name: 'Abhishek Singh',
