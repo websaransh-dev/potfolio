@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "We create viral reels, stunning photoshoots, and social media strategies that grow your brand. Trusted by 500+ brands worldwide.",
   keywords: "social media agency, reel production, content creation, instagram growth, influencer marketing",
   icons: {
-    icon: "/logo.webp",
+    icon: [{ url: "/logo.webp", type: "image/webp" }],
     shortcut: "/logo.webp",
     apple: "/logo.webp",
   },
