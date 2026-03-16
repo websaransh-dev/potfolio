@@ -1,38 +1,40 @@
 ﻿'use client'
 
 import { motion } from 'framer-motion'
-import { Mail, CalendarDays, Tag } from 'lucide-react'
+import { Instagram, MessageCircle, Tag } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import Link from 'next/link'
 
 const actions = [
   {
-    Icon: CalendarDays,
-    label: 'Book a Call',
-    description: 'Schedule a free 30-minute strategy session',
-    href: '#',
-    color: '#FF6A3D',
-    bg: 'rgba(255,106,61,0.08)',
-    border: 'rgba(255,106,61,0.2)',
+    Icon: Instagram,
+    label: 'Instagram',
+    description: '@pixelperfection_157',
+    href: 'https://www.instagram.com/pixelperfection_157?igsh=MWNxOWI2cXgwN244aw==',
+    color: '#e1306c',
+    bg: 'rgba(225,48,108,0.08)',
+    border: 'rgba(225,48,108,0.2)',
+    external: true,
   },
   {
     Icon: FaWhatsapp,
     label: 'WhatsApp',
-    description: 'Chat with us — typically replies within 1 hour',
-    href: 'https://wa.me/15551234567',
+    description: '+91 91197 84415',
+    href: 'https://wa.me/919119784415',
     color: '#25D366',
     bg: 'rgba(37,211,102,0.08)',
     border: 'rgba(37,211,102,0.2)',
     external: true,
   },
   {
-    Icon: Mail,
-    label: 'Email Us',
-    description: 'hello@ascendmedia.co',
-    href: 'mailto:hello@ascendmedia.co',
+    Icon: MessageCircle,
+    label: 'Quick Message',
+    description: 'DM on Instagram or message us on WhatsApp',
+    href: 'https://www.instagram.com/pixelperfection_157?igsh=MWNxOWI2cXgwN244aw==',
     color: '#FFB38A',
     bg: 'rgba(255,179,138,0.08)',
     border: 'rgba(255,179,138,0.2)',
+    external: true,
   },
   {
     Icon: Tag,
@@ -49,7 +51,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section-padding bg-[#0d0d0d] relative overflow-hidden">
       <div
-        className="absolute top-0 left-0 w-[450px] h-[450px] opacity-[0.07] pointer-events-none"
+        className="absolute top-0 left-0 h-112.5 w-112.5 opacity-[0.07] pointer-events-none"
         style={{ background: 'radial-gradient(circle, #FF6A3D, transparent)', filter: 'blur(100px)' }}
       />
 
@@ -95,7 +97,7 @@ export default function Contact() {
                   }}
                 >
                   <div
-                    className="w-14 h-14 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300"
+                    className="h-14 w-14 shrink-0 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
                     style={{ background: action.bg, border: `1.5px solid ${action.border}` }}
                   >
                     <action.Icon size={24} color={action.color} />

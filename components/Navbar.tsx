@@ -1,14 +1,14 @@
 'use client'
 
+import Image from 'next/image'
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Link from 'next/link'
-import { Menu, X, Zap } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 
 const navLinks = [
   { name: 'Services', href: '#services' },
   { name: 'Work', href: '#portfolio' },
-  { name: 'Results', href: '#case-studies' },
   { name: 'Process', href: '#process' },
   { name: 'Team', href: '#team' },
   { name: 'Pricing', href: '#pricing' },
@@ -39,13 +39,15 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2.5 group">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#FF6A3D] to-[#FFB38A] flex items-center justify-center shadow-[0_0_20px_rgba(255,106,61,0.4)] group-hover:scale-110 transition-transform duration-300">
-                <Zap className="w-4 h-4 text-white" fill="white" />
-              </div>
-              <span className="text-xl font-black tracking-tight text-white">
-                ASCEND<span className="text-[#FF6A3D]">.</span>
-              </span>
+            <Link href="/" className="flex shrink-0 items-center">
+              <Image
+                src="/logo.webp"
+                alt="Pixel perfection"
+                width={190}
+                height={76}
+                className="h-12 w-auto max-w-[130px] object-contain sm:h-10 sm:max-w-[170px]"
+                priority
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -65,9 +67,9 @@ export default function Navbar() {
             <div className="hidden md:block">
               <Link
                 href="#contact"
-                className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#FF6A3D] to-[#FFB38A] text-sm font-semibold text-white hover:shadow-[0_0_30px_rgba(255,106,61,0.5)] transition-all duration-300 hover:scale-105"
+                className="rounded-xl bg-linear-to-r from-[#FF6A3D] to-[#FFB38A] px-5 py-2.5 text-sm font-semibold text-white hover:shadow-[0_0_30px_rgba(255,106,61,0.5)] transition-all duration-300 hover:scale-105"
               >
-                Book a Free Call
+                Start Your Project
               </Link>
             </div>
 
@@ -107,9 +109,9 @@ export default function Navbar() {
               <Link
                 href="#contact"
                 onClick={() => setMenuOpen(false)}
-                className="mt-3 py-3.5 text-center rounded-xl bg-gradient-to-r from-[#FF6A3D] to-[#FFB38A] text-sm font-bold text-white"
+                className="mt-3 rounded-xl bg-linear-to-r from-[#FF6A3D] to-[#FFB38A] py-3.5 text-center text-sm font-bold text-white"
               >
-                Book a Free Call
+                Start Your Project
               </Link>
             </div>
           </motion.div>

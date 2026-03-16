@@ -17,10 +17,10 @@ const floatingIcons = [
 ]
 
 const stats = [
-  { value: '500+', label: 'Brands Grown' },
-  { value: '10M+', label: 'Views Generated' },
-  { value: '98%',  label: 'Client Retention' },
-  { value: '5+',   label: 'Years Experience' },
+  { value: '6', label: 'Active Clients' },
+  { value: '20+', label: 'Clients Worked With' },
+  { value: '100+', label: 'Campaigns Delivered' },
+  { value: '24/7', label: 'Support & Monitoring' },
 ]
 
 const containerVariants = {
@@ -85,7 +85,7 @@ export default function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#FF6A3D] opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-[#FF6A3D]" />
           </span>
-          🔥 500+ Brands Grown Across Social Media
+          🔥 6 Active Clients • Worked With 20+ Brands
         </motion.div>
 
         {/* Headline */}

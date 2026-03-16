@@ -43,14 +43,14 @@ export default function CTA() {
           </h2>
 
           <p className="text-xl text-[#B3B3B3] mb-10 max-w-2xl mx-auto leading-relaxed">
-            Join 500+ brands already growing with ASCEND. Let&apos;s build your social media empire — together.
+            Build a stronger social presence with Pixel perfection through strategy, content creation, campaign support, and consistent account management.
           </p>
 
           <Link
             href="#contact"
-            className="group inline-flex items-center gap-3 px-10 py-5 rounded-2xl bg-gradient-to-r from-[#FF6A3D] to-[#FFB38A] text-lg font-black text-white shadow-[0_0_60px_rgba(255,106,61,0.35)] hover:shadow-[0_0_100px_rgba(255,106,61,0.55)] transition-all duration-300 hover:scale-105"
+            className="group inline-flex items-center gap-3 rounded-2xl bg-linear-to-r from-[#FF6A3D] to-[#FFB38A] px-10 py-5 text-lg font-black text-white shadow-[0_0_60px_rgba(255,106,61,0.35)] hover:shadow-[0_0_100px_rgba(255,106,61,0.55)] transition-all duration-300 hover:scale-105"
           >
-            Book a Free Consultation
+            Get Your Free Strategy Call
             <ArrowRight className="w-5 h-5 group-hover:translate-x-2 transition-transform duration-300" />
           </Link>
 

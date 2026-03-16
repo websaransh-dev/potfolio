@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import LogoLoader from "@/components/LogoLoader";
 import "./globals.css";
 
 const inter = Inter({
@@ -13,6 +14,11 @@ export const metadata: Metadata = {
   description:
     "We create viral reels, stunning photoshoots, and social media strategies that grow your brand. Trusted by 500+ brands worldwide.",
   keywords: "social media agency, reel production, content creation, instagram growth, influencer marketing",
+  icons: {
+    icon: "/logo.webp",
+    shortcut: "/logo.webp",
+    apple: "/logo.webp",
+  },
 };
 
 export default function RootLayout({
@@ -23,6 +29,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.variable} font-sans antialiased bg-[#0a0a0f] text-white`}>
+        <LogoLoader />
         {children}
       </body>
     </html>

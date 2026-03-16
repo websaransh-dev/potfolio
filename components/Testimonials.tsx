@@ -9,7 +9,7 @@ const testimonials = [
     name: 'Jessica Park',
     position: 'CEO, Luna Beauty',
     rating: 5,
-    text: "ASCEND completely transformed our social presence. In 6 months we went from 20K to 200K followers. The quality of their reels and content strategy is absolutely unmatched.",
+    text: "Pixel perfection completely transformed our social presence. In 6 months we went from 20K to 200K followers. The quality of their content strategy and execution is absolutely unmatched.",
     gradient: 'from-[#e1306c] to-[#FF6A3D]',
     initials: 'JP',
   },
@@ -17,7 +17,7 @@ const testimonials = [
     name: 'David Okafor',
     position: 'Owner, Metro Grill',
     rating: 5,
-    text: "We saw a 300% increase in restaurant bookings directly from Instagram. Customers come in specifically because of a reel they saw. The ROI is incredible.",
+    text: "We saw a 300% increase in restaurant bookings directly from Instagram. Customers come in specifically because of the content they saw online. The ROI is incredible.",
     gradient: 'from-[#f59e0b] to-[#ef4444]',
     initials: 'DO',
   },
@@ -33,7 +33,7 @@ const testimonials = [
     name: 'Tom Huang',
     position: 'Marketing Director, Brew House',
     rating: 5,
-    text: "Every reel ASCEND produces tells our brand story perfectly. We've achieved a 400% ROI on every campaign. I recommend them to every business owner I know.",
+    text: "Every campaign Pixel perfection produces tells our brand story perfectly. We've achieved a 400% ROI on every campaign. I recommend them to every business owner I know.",
     gradient: 'from-[#FF8A63] to-[#FFB38A]',
     initials: 'TH',
   },
@@ -56,7 +56,7 @@ export default function Testimonials() {
   return (
     <section id="testimonials" className="section-padding bg-[#0d0d0d] relative overflow-hidden">
       <div
-        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] opacity-[0.08] pointer-events-none"
+        className="absolute bottom-0 left-1/2 h-75 w-150 -translate-x-1/2 opacity-[0.08] pointer-events-none"
         style={{ background: 'radial-gradient(ellipse, #FF6A3D, transparent)', filter: 'blur(80px)' }}
       />
 
@@ -104,7 +104,7 @@ export default function Testimonials() {
 
             <div className="flex items-center gap-4">
               <div
-                className={`w-12 h-12 rounded-xl bg-gradient-to-br ${testimonials[current].gradient} flex items-center justify-center text-base font-black text-white flex-shrink-0`}
+                className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-linear-to-br ${testimonials[current].gradient} text-base font-black text-white`}
               >
                 {testimonials[current].initials}
               </div>
