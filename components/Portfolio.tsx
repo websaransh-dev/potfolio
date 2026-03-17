@@ -3,21 +3,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowUpRight, Eye, Tag, X } from 'lucide-react'
-import Image, { StaticImageData } from 'next/image'
-import gallery01 from './images-gallery/pixelperfection_157_14041222_105001452.jpg'
-import gallery02 from './images-gallery/pixelperfection_157_14041222_105004444.jpg'
-import gallery03 from './images-gallery/pixelperfection_157_14041222_105024208.jpg'
-import gallery04 from './images-gallery/pixelperfection_157_14041222_105058507.jpg'
-import gallery05 from './images-gallery/pixelperfection_157_14041222_105130070.jpg'
-import gallery06 from './images-gallery/pixelperfection_157_14041222_105138784.jpg'
-import gallery07 from './images-gallery/pixelperfection_157_14041222_105147025.jpg'
-import gallery08 from './images-gallery/pixelperfection_157_14041222_105154934.jpg'
-import gallery09 from './images-gallery/pixelperfection_157_14041222_105458008.jpg'
-import gallery10 from './images-gallery/pixelperfection_157_14041222_114441424.jpg'
-import gallery11 from './images-gallery/pixelperfection_157_14041222_114448201.jpg'
-import gallery12 from './images-gallery/pixelperfection_157_14041222_114527346.jpg'
-import gallery13 from './images-gallery/pixelperfection_157_14041222_114543132.jpg'
-import gallery14 from './images-gallery/pixelperfection_157_14041222_114608565.jpg'
+import Image from 'next/image'
 
 const tabs = ['All', 'Photos', 'Campaigns'] as const
 
@@ -25,7 +11,7 @@ interface PortfolioItem {
   type: 'Photos' | 'Campaigns'
   title: string
   client: string
-  image: StaticImageData
+  image: string
   accent: string
   format: string
   tags: string[]
@@ -36,7 +22,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Launch Product Frames',
     client: 'Beauty Label',
-    image: gallery01,
+    image: '/gallery/pixelperfection_157_14041222_105001452.jpg',
     accent: '#FF6A3D',
     format: 'Product Shoot',
     tags: ['Launch', 'Studio', 'Retail'],
@@ -45,7 +31,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Brand Editorial Mood',
     client: 'Fashion Campaign',
-    image: gallery02,
+    image: '/gallery/pixelperfection_157_14041222_105004444.jpg',
     accent: '#FFB38A',
     format: 'Editorial',
     tags: ['Branding', 'Direction', 'Visual Identity'],
@@ -54,7 +40,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Storytelling Lifestyle Set',
     client: 'Hospitality Brand',
-    image: gallery03,
+    image: '/gallery/pixelperfection_157_14041222_105024208.jpg',
     accent: '#f59e0b',
     format: 'Lifestyle Shoot',
     tags: ['Atmosphere', 'People', 'Narrative'],
@@ -63,7 +49,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Campaigns',
     title: 'Campaign Hero Visuals',
     client: 'Growth Campaign',
-    image: gallery04,
+    image: '/gallery/pixelperfection_157_14041222_105058507.jpg',
     accent: '#10b981',
     format: 'Campaign Creative',
     tags: ['Ads', 'Launch', 'Conversion'],
@@ -72,7 +58,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Lifestyle Collection',
     client: 'Wellness Brand',
-    image: gallery05,
+    image: '/gallery/pixelperfection_157_14041222_105130070.jpg',
     accent: '#FFB38A',
     format: 'Lookbook',
     tags: ['Lifestyle', 'Soft Light', 'Premium'],
@@ -81,7 +67,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Brand Refresh Gallery',
     client: 'Cafe Brand',
-    image: gallery06,
+    image: '/gallery/pixelperfection_157_14041222_105138784.jpg',
     accent: '#FF6A3D',
     format: 'Brand Shoot',
     tags: ['Refresh', 'Identity', 'Content Bank'],
@@ -90,7 +76,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Campaigns',
     title: 'Seasonal Promo Creatives',
     client: 'Hotel Campaign',
-    image: gallery07,
+    image: '/gallery/pixelperfection_157_14041222_105147025.jpg',
     accent: '#10b981',
     format: 'Campaign Set',
     tags: ['Seasonal', 'Offer', 'Digital Ads'],
@@ -99,7 +85,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Product Showcase',
     client: 'Skincare Line',
-    image: gallery08,
+    image: '/gallery/pixelperfection_157_14041222_105154934.jpg',
     accent: '#FF6A3D',
     format: 'Product Photography',
     tags: ['Packaging', 'Close-up', 'Commerce'],
@@ -108,7 +94,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'High-Energy Brand Frames',
     client: 'Activewear Label',
-    image: gallery09,
+    image: '/gallery/pixelperfection_157_14041222_105458008.jpg',
     accent: '#ef4444',
     format: 'Campaign Shoot',
     tags: ['Bold', 'Dynamic', 'Brand Presence'],
@@ -117,7 +103,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Detail-Oriented Product Set',
     client: 'Luxury Product',
-    image: gallery10,
+    image: '/gallery/pixelperfection_157_14041222_114441424.jpg',
     accent: '#FFD2B5',
     format: 'Studio Detail',
     tags: ['Texture', 'Highlights', 'E-commerce'],
@@ -126,7 +112,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Natural Light Lifestyle',
     client: 'Daily Use Brand',
-    image: gallery11,
+    image: '/gallery/pixelperfection_157_14041222_114448201.jpg',
     accent: '#D98A5B',
     format: 'Lifestyle Content',
     tags: ['Natural', 'Warm', 'Audience Fit'],
@@ -135,7 +121,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Campaigns',
     title: 'Campaign Storyboard Stills',
     client: 'Promo Rollout',
-    image: gallery12,
+    image: '/gallery/pixelperfection_157_14041222_114527346.jpg',
     accent: '#f59e0b',
     format: 'Campaign Assets',
     tags: ['Storyboard', 'Social', 'Ads'],
@@ -144,7 +130,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Identity-Focused Shoot',
     client: 'Signature Brand',
-    image: gallery13,
+    image: '/gallery/pixelperfection_157_14041222_114543132.jpg',
     accent: '#10b981',
     format: 'Brand Visuals',
     tags: ['Signature', 'Positioning', 'Premium'],
@@ -153,7 +139,7 @@ const portfolioItems: PortfolioItem[] = [
     type: 'Photos',
     title: 'Hero Product Composition',
     client: 'Consumer Brand',
-    image: gallery14,
+    image: '/gallery/pixelperfection_157_14041222_114608565.jpg',
     accent: '#FF6A3D',
     format: 'Hero Shot',
     tags: ['Hero', 'Product', 'Conversion'],
